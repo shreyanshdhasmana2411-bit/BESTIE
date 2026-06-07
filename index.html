@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Friend Day 💛</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+overflow:hidden;
+background:linear-gradient(135deg,#ffcad4,#ffd166,#ff8fab);
+height:100vh;
+}
+
+.page{
+display:none;
+width:100%;
+height:100vh;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+position:absolute;
+top:0;
+left:0;
+}
+
+.active{
+display:flex;
+}
+
+h1{
+font-family:'Pacifico',cursive;
+font-size:3rem;
+color:white;
+text-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+.subtitle{
+color:white;
+font-size:1.1rem;
+margin-top:10px;
+}
+
+.card{
+background:rgba(255,255,255,.2);
+backdrop-filter:blur(10px);
+padding:25px;
+border-radius:25px;
+max-width:700px;
+width:90%;
+box-shadow:0 8px 30px rgba(0,0,0,.15);
+}
+
+button{
+margin-top:25px;
+padding:14px 28px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff4d6d;
+font-weight:bold;
+font-size:17px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+input{
+width:260px;
+padding:14px;
+border:none;
+border-radius:30px;
+margin-top:20px;
+font-size:16px;
+text-align:center;
+}
+
+.teddy{
+font-size:85px;
+margin-bottom:15px;
+animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+
+.note{
+line-height:1.9;
+font-size:1rem;
+color:white;
+}
+
+.hearts{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+overflow:hidden;
+}
+
+.hearts span{
+position:absolute;
+font-size:24px;
+animation:float 10s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:1;
+}
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+#musicBtn{
+background:#fff;
+color:#ff4d6d;
+}
+
+@media(max-width:768px){
+
+h1{
+font-size:2.2rem;
+}
+
+.note{
+font-size:.95rem;
+}
+
+.teddy{
+font-size:70px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<!-- PAGE 1 -->
+
+<div class="page active" id="page1">
+
+<div class="teddy">🧸💛</div>
+
+<h1>Happy Best Friend Day</h1>
+
+<p class="subtitle">
+To Someone Very Special ✨
+</p>
+
+<button onclick="showPage('page2')">
+Tap To Unlock 🗝️
+</button>
+
+</div>
+
+<!-- PAGE 2 -->
+
+<div class="page" id="page2">
+
+<div class="card">
+
+<h1 style="font-size:2.3rem">
+Secret Password 💛
+</h1>
+
+<input
+type="password"
+id="pass"
+placeholder="Enter Password">
+
+<br>
+
+<button onclick="checkPassword()">
+Unlock ✨
+</button>
+
+<p id="error"
+style="color:white;margin-top:10px;">
+</p>
+
+</div>
+
+</div>
+
+<!-- PAGE 3 -->
+
+<div class="page" id="page3">
+
+<div class="teddy">🧸✨</div>
+
+<h1>Yayyyy!</h1>
+
+<p class="subtitle">
+You unlocked something special 💛
+</p>
+
+<button onclick="showPage('page4')">
+Tap To Continue 💫
+</button>
+
+</div>
+<!-- PAGE 4 -->
+
+<div class="page" id="page4">
+
+<div class="teddy">🎵🧸</div>
+
+<h1>A Little Melody For You</h1>
+
+<p class="subtitle">
+Some moments deserve a soundtrack 💛✨
+</p>
+
+<audio id="bgMusic" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn" onclick="playMusic()">
+Play Music 🎶
+</button>
+
+<button onclick="showPage('page5')">
+Tap To Continue 💛
+</button>
+
+</div>
+
+<!-- PAGE 5 -->
+
+<div class="page" id="page5">
+
+<div class="card">
+
+<h1 style="margin-bottom:20px">
+A Little Note For You 💌
+</h1>
+
+<div class="note">
+
+Hey Devi 💛
+
+<br><br>
+
+I just wanted to take a moment and remind you
+how grateful I am to have you in my life.
+
+<br><br>
+
+Thank you for all the laughs,
+the random conversations,
+the memories,
+and all the little moments
+that made our friendship special. ✨
+
+<br><br>
+
+Life feels a little brighter
+when you're around. 🌸
+
+<br><br>
+
+No matter how busy life gets,
+or how much time passes,
+you'll always be someone
+I genuinely appreciate.
+
+<br><br>
+
+Some people become friends,
+but a few become comfort places. 💛
+
+<br><br>
+
+Thank you for being one of mine. 🧸✨
+
+<br><br>
+
+Keep smiling.
+Keep shining.
+Keep being the amazing person you are.
+
+<br><br>
+
+Happy Best Friend Day 💛
+
+<br><br>
+
+— Dev 💌
+
+</div>
+
+</div>
+
+</div>
+<script>
+
+function showPage(pageId){
+
+document.querySelectorAll('.page')
+.forEach(page=>{
+page.classList.remove('active');
+});
+
+document.getElementById(pageId)
+.classList.add('active');
+
+}
+
+function checkPassword(){
+
+let password =
+document.getElementById("pass").value;
+
+if(password==="DEVI"){
+
+showPage("page3");
+
+}else{
+
+document.getElementById("error")
+.innerHTML =
+"Wrong Password Bestie 😤🧸";
+
+}
+
+}
+
+function playMusic(){
+
+const music =
+document.getElementById("bgMusic");
+
+music.play();
+
+document.getElementById("musicBtn")
+.innerHTML =
+"Music Playing 🎶💛";
+
+}
+
+const hearts =
+document.getElementById("hearts");
+
+for(let i=0;i<40;i++){
+
+let heart =
+document.createElement("span");
+
+heart.innerHTML =
+Math.random() > 0.5 ? "💛" : "💖";
+
+heart.style.left =
+Math.random()*100 + "%";
+
+heart.style.animationDelay =
+Math.random()*10 + "s";
+
+heart.style.fontSize =
+(18 + Math.random()*22) + "px";
+
+hearts.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
